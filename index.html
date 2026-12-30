@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div>
+            <h1>TaskFlow</h1>
+            <p>Organize your work. Stay productive.</p>
+        </div>
+
+        <div class="task-form">
+            <input type="text" placeholder="Enter a new task">
+
+            <select>
+                <option value="">Select Priority</option>
+                <option>High</option>
+                <option>Medium</option>
+                <option>Low</option>
+            </select>
+
+            <button type="button">+ Add Task</button>
+        </div>
+    </header>
+
+    <main class="board">
+
+        <section class="column">
+            <h2>To Do <span>2</span></h2>
+
+            <div class="task-card">
+                <h3>Design homepage</h3>
+                <p>Create the website homepage layout.</p>
+                <span class="priority high">High Priority</span>
+            </div>
+
+            <div class="task-card">
+                <h3>Prepare project report</h3>
+                <p>Complete the initial project documentation.</p>
+                <span class="priority medium">Medium Priority</span>
+            </div>
+        </section>
+
+        <section class="column">
+            <h2>In Progress <span>2</span></h2>
+
+            <div class="task-card">
+                <h3>Develop navigation bar</h3>
+                <p>Build the website navigation section.</p>
+                <span class="priority high">High Priority</span>
+            </div>
+
+            <div class="task-card">
+                <h3>Choose color palette</h3>
+                <p>Select suitable colors for the website.</p>
+                <span class="priority low">Low Priority</span>
+            </div>
+        </section>
+
+        <section class="column">
+            <h2>Done <span>2</span></h2>
+
+            <div class="task-card">
+                <h3>Create project folder</h3>
+                <p>Set up the project files.</p>
+                <span class="priority low">Low Priority</span>
+            </div>
+
+            <div class="task-card">
+                <h3>Collect requirements</h3>
+                <p>Understand the project requirements.</p>
+                <span class="priority medium">Medium Priority</span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 TaskFlow | Stay Organized, Stay Productive</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
